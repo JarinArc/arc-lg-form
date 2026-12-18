@@ -2129,7 +2129,7 @@ const BRANDS = [
     "id": "TA",
     "name": "ThinkAdvisor",
     "isCustom": null,
-    "logoUrl": "https://www.thinkadvisor.com/_nuxt/img/ALM_ThinkAdvisor.84d9263.png",
+    "logoUrl": "https://thinkadvisor.com/_nuxt/img/ALM_ThinkAdvisor.84d9263.png",
     "subAudiences": null,
     "subAudienceCombos": {},
     "accountReps": [
@@ -10685,7 +10685,7 @@ const BRANDS = [
           "subAudience": null,
           "category": "Number of Employees",
           "label": "2,500 - 4,999",
-          "type": "standard"
+          "type": "optional"
         },
         {
           "subAudience": null,
@@ -10703,7 +10703,7 @@ const BRANDS = [
           "subAudience": null,
           "category": "Number of Employees",
           "label": "1,000 - 2,499",
-          "type": "standard"
+          "type": "optional"
         },
         {
           "subAudience": null,
@@ -11113,7 +11113,7 @@ const BRANDS = [
           "subAudience": null,
           "category": "Number of Employees",
           "label": "500 - 999",
-          "type": "standard"
+          "type": "optional"
         },
         {
           "subAudience": null,
@@ -11155,13 +11155,13 @@ const BRANDS = [
           "subAudience": null,
           "category": "Number of Employees",
           "label": "250 - 499",
-          "type": "standard"
+          "type": "optional"
         },
         {
           "subAudience": null,
           "category": "Number of Employees",
           "label": "100 - 249",
-          "type": "standard"
+          "type": "optional"
         },
         {
           "subAudience": null,
